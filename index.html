@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інтернет-магазин</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Інтернет-магазин</h1>
+        <p>Каталог товарів та кошик покупок</p>
+    </header>
+
+    <main>
+        <section class="summary">
+            <h2>Інформація про магазин</h2>
+            <p>Загальна вартість товарів на складі:
+                <strong id="total-value">0 грн</strong>
+            </p>
+            <p>Товарів у кошику:
+                <strong id="cart-count">0</strong>
+            </p>
+        </section>
+
+        <section class="catalog">
+            <h2>Каталог товарів</h2>
+
+            <div class="filters">
+                <button class="filter-btn active" data-category="Усі">
+                    Усі
+                </button>
+                <button class="filter-btn" data-category="Електроніка">
+                    Електроніка
+                </button>
+                <button class="filter-btn" data-category="Аксесуари">
+                    Аксесуари
+                </button>
+                <button class="filter-btn" data-category="Техніка">
+                    Техніка
+                </button>
+            </div>
+
+            <div id="products-list" class="products-list"></div>
+        </section>
+
+        <section class="cart">
+            <h2>Кошик покупок</h2>
+            <div id="cart-list">
+                <p>Кошик порожній.</p>
+            </div>
+        </section>
+
+        <section class="add-product">
+            <h2>Додати новий товар</h2>
+
+            <form id="product-form">
+                <label for="product-name">Назва товару:</label>
+                <input type="text" id="product-name" required>
+
+                <label for="product-price">Ціна (грн):</label>
+                <input type="number" id="product-price" min="1" required>
+
+                <label for="product-category">Категорія:</label>
+                <select id="product-category" required>
+                    <option value="Електроніка">Електроніка</option>
+                    <option value="Аксесуари">Аксесуари</option>
+                    <option value="Техніка">Техніка</option>
+                </select>
+
+                <label for="product-quantity">Кількість:</label>
+                <input type="number" id="product-quantity" min="0" required>
+
+                <button type="submit">Додати товар</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Практична робота з JavaScript. Тема 6.</p>
+    </footer>
+
+</body>
+</html>
